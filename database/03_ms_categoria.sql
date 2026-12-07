@@ -10,6 +10,6 @@ CREATE TABLE IF NOT EXISTS categorias (
 
 -- Categorías que ya usan los productos de ejemplo (etiquetas tomadas de Productos.jsx).
 INSERT IGNORE INTO categorias (valor, etiqueta, icono) VALUES
-('componentes', 'Componentes', 'fa-microchip'),
-('consolas', 'Consolas & Laptops', 'fa-gamepad'),
-('perifericos', 'Periféricos & Monitores', 'fa-keyboard');
+('accion',     'Acción & Aventura', 'fa-khanda'),
+('rpg',        'RPG',               'fa-dragon'),
+('deportes',   'Deportes & Carreras','fa-futbol');

@@ -16,28 +16,28 @@ CREATE TABLE IF NOT EXISTS resenas (
 -- Seed de reseñas (convertido desde supabase/seed_productos.sql). Solo se carga si la tabla está vacía.
 INSERT INTO resenas (producto_id, usuario, calificacion, comentario, fecha)
 SELECT * FROM (
-  SELECT 'rtx3080' AS producto_id, 'Carlos M.' AS usuario, 5 AS calificacion, 'Rendimiento impecable para 1440p. Muy silenciosa.' AS comentario, '2026-08-10' AS fecha
+  SELECT 'switchSports' AS producto_id, 'Camila L.' AS usuario, 4 AS calificacion, 'Perfecto para jugar en familia, los bolos son adictivos.' AS comentario, '2026-08-10' AS fecha
   UNION ALL
-  SELECT 'monitorZowie', 'Matías K.', 5, 'La mejor tasa de refresco para competitivo. 10/10.', '2026-09-02'
+  SELECT 'expedition33', 'Matías K.', 5, 'Historia, musica y combate increibles. Un RPG que no hay que perderse.', '2026-09-02'
   UNION ALL
-  SELECT 'switch2', 'Ana G.', 4, 'Excelente salto gráfico, la pantalla se ve increíble.', '2026-08-15'
+  SELECT 'nba2k', 'Felipe R.', 4, 'Los graficos son una locura y el modo carrera esta muy completo.', '2026-08-15'
   UNION ALL
-  SELECT 'switch2', 'Felipe R.', 5, 'Los nuevos joy-cons son mucho más cómodos.', '2026-09-01'
+  SELECT 'forzaHorizon', 'Luis P.', 5, 'Conducir por esos paisajes es una maravilla, muchisimos autos para elegir.', '2026-07-20'
   UNION ALL
-  SELECT 'notebookLegion', 'Luis P.', 5, 'Corre todo en ultra sin calentarse demasiado.', '2026-07-20'
+  SELECT 'fifa', 'Javier V.', 4, 'Muy buena jugabilidad, ideal para jugar con amigos.', '2026-09-05'
   UNION ALL
-  SELECT 'ryzen7', 'Javier V.', 5, 'Potencia bruta para multitarea y gaming.', '2026-09-05'
+  SELECT 'baldursGate3', 'Diego R.', 5, 'Cada decision importa. Cientos de horas y sigo descubriendo cosas.', '2026-08-12'
   UNION ALL
-  SELECT 'refCorsair', 'Diego R.', 4, 'Mantiene mi CPU bajo los 60 grados jugando. El RGB es hermoso.', '2026-08-12'
+  SELECT 'eldenRing', 'Sofía T.', 5, 'Dificil pero justo. Explorar el mundo es una experiencia unica.', '2026-08-28'
   UNION ALL
-  SELECT 'tecladoProX60', 'Sofía T.', 5, 'Tamaño perfecto para el escritorio y switches súper suaves.', '2026-08-28'
+  SELECT 'witcher3', 'Carlos M.', 5, 'Sigue siendo el mejor RPG de mundo abierto. Las misiones secundarias son geniales.', '2026-09-10'
   UNION ALL
-  SELECT 'superlight2', 'Felipe C.', 5, 'No pesa absolutamente nada y la batería dura semanas.', '2026-09-10'
+  SELECT 'tlou2', 'Ana G.', 5, 'Una historia dura pero impresionante, con una jugabilidad muy pulida.', '2026-09-01'
   UNION ALL
-  SELECT 'audifonosRazer', 'Camila L.', 5, 'El diseño de Gengar es precioso y el audio espacial funciona genial.', '2026-09-01'
+  SELECT 'godOfWar', 'Tomás H.', 5, 'El combate se siente brutal y la historia de Kratos y Atreus es preciosa.', '2026-09-14'
   UNION ALL
-  SELECT 'Nvidia5090', 'Tomás H.', 5, 'Una verdadera bestia. Asegúrense de tener una buena fuente de poder.', '2026-09-14'
+  SELECT 'rdr2', 'Eduardo S.', 5, 'El mundo abierto mas vivo que he jugado. Arthur Morgan es un personajazo.', '2026-09-16'
   UNION ALL
-  SELECT 'Nvidia5090', 'Eduardo S.', 4, 'El precio es altísimo, pero el rendimiento no tiene rival.', '2026-09-16'
+  SELECT 'gta6', 'Fernanda B.', 5, 'Muy esperado, el mundo y los graficos son impresionantes.', '2026-09-18'
 ) AS semilla
 WHERE NOT EXISTS (SELECT 1 FROM resenas);
